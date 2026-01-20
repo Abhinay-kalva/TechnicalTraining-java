@@ -1,0 +1,36 @@
+// Abstract class
+abstract class Book
+
+
+
+
+   {
+    String title;
+
+    // Abstract method to assign title
+    abstract void setTitle(String title);
+
+    // Concrete method to get title
+    String getTitle() {
+        return title;
+    }
+}
+
+// Subclass
+class MyBook extends Book {
+
+    // Implementing abstract method
+    void setTitle(String title) {
+        this.title = title;
+    }
+}
+
+// Main class
+public class Main {
+    public static void main(String[] args) {
+        MyBook book = new MyBook();
+        book.setTitle("Java Programming");
+
+        System.out.println("The title is: " + book.getTitle());
+    }
+}

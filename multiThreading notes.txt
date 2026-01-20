@@ -1,0 +1,13 @@
+process based multitusking suitable at os level
+in process based multitasking each process has it own memory i.e, heavy weight 
+the cost of communication between the processes is high 
+switching from one process to another requires some time for saving and loading registers memory maps,updating list etc
+
+
+Thread-Based Multitasking 
+
+executing several tasks simultaneously where each task is a seperate independent part of the same program is called "thread based multitasking"and each independent part is called a "THread"
+
+suits at programatic level 
+threads share the same adress base i.e, lightweight 
+cost of communication is low
